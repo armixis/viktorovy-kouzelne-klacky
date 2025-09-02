@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viktorovy Kouzelné Klacky</title>
+	<title>Viktorovy Kouzelné Klacky</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: linear-gradient(135deg, #ffcf77, #ff9d9d, #87e1ff);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 20px;
+      border-bottom: 4px solid #ff7b00;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      color: #e64a19;
+      text-shadow: 2px 2px 0px #fff;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #444;
+      font-style: italic;
+    }
+
+    .hero {
+      padding: 40px 20px;
+    }
+
+    .hero img {
+      max-width: 280px;
+      border-radius: 20px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .hero h2 {
+      margin-top: 20px;
+      font-size: 2em;
+      color: #d84315;
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      color: #ff5722;
+    }
+
+    .card p {
+      font-size: 0.95em;
+    }
+
+    .price {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #2e7d32;
+      margin: 10px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff7b00;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #e65100;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(255,255,255,0.7);
+      border-top: 4px solid #ff7b00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Viktorovy Kouzelné Klacky</h1>
+    <p>"Když to nejde, klacek pomůže!"</p>
+  </header>
+
+  <section class="hero">
+    <img src="plakat.png" alt="Reklamní plakát s klackem">
+    <h2>Klacky na všechny životní problémy!</h2>
+    <p>Oprava židle? Stavba bunkru? Nebo prostě jen paráda?  
+    Viktorovy klacky to jistí!</p>
+  </section>
+
+  <section class="products">
+    <div class="card">
+      <h3>Klacek Mini</h3>
+      <p>Malý, skladný, vhodný na každodenní drobnosti.</p>
+      <div class="price">49 Kč</div>
+      <a href="#" class="btn">Koupit</a>
+    </div>
+    <div class="card">
+      <h3>Klacek Standard</h3>
+      <p>Univerzální pomocník do každé domácnosti.</p>
+      <div class="price">99 Kč</div>
+      <a href="#" class="btn">Koupit</a>
+    </div>
+    <div class="card">
+      <h3>Klacek Mega</h3>
+      <p>Extra pevný klacek – na ty největší problémy.</p>
+      <div class="price">199 Kč</div>
+      <a href="#" class="btn">Koupit</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Viktorovy Kouzelné Klacky – Všechny práva vyklackovány 😄</p>
+  </footer>
+</body>
+</html>
+<img src="plakat.png" alt="Reklamní plakát s klackem">
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viktorovy Kouzelné Klacky</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: linear-gradient(135deg, #ffcf77, #ff9d9d, #87e1ff);
+      color: #333;
+      text-align: center;
+    }
+
+    /* Levá a pravá reklama */
+    .side-ad {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 150px;
+    }
+
+    .side-ad img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .left-ad {
+      left: 10px;
+    }
+
+    .right-ad {
+      right: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Levá reklama -->
+  <div class="side-ad left-ad">
+    <img src="sigma.jpg" alt="Viktor Sigma">
+  </div>
+
+  <!-- Pravá reklama -->
+  <div class="side-ad right-ad">
+    <img src="martin.png" alt="Martin">
+  </div>
+
+  <header>
+    <h1>Viktorovy Kouzelné Klacky</h1>
+    <p>"Když to nejde, klacek pomůže!"</p>
+  </header>
+
+  <section class="hero">
+    <img src="plakat.png" alt="Reklamní plakát s klackem">
+    <h2>Klacky na všechny životní problémy!</h2>
+    <p>Oprava židle? Stavba bunkru? Nebo prostě jen paráda?<br>
+    Viktorovy klacky to jistí!</p>
+  </section>
+</body>
+</html>
